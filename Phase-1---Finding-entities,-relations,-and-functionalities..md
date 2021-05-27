@@ -1,6 +1,6 @@
 ## Finding the entities
 1. Customers:{Cname,CAddress,CMobileNum,Custid,Ctransid,email_id,password}
-2. Sellers:{Sname,Sid,Saddress,pid,wid}
+2. Sellers:{Sname,Sid,pid,wid}
 3. Administrator:{Adname,AdId,Wid}
 4. Shipment:{cid,Address,areaCode,shipmentCharges}
 5. Product:{Pname,Brand,Pid,Cost,availability,wid}
@@ -11,11 +11,11 @@
 10. Warehouse;{Wid,pid,itemsAvailability}
 
 ## Finding the relations
-1. Sell - relation between sellers and product and Warehouse
+1. Sell - relation between sellers and product 
 2. Buys - relation between customer and product
 3. Write - relation between customer and review
 4. Pay - relation between customer and transaction
-5. Administrate - relation between administrator and Warehouse and product
+5. Administrate - relation between administrator and Warehouse 
 6. Add_item - relation between customer and cart
 7. Type of customer - relation between customer and category of customers
 8. Shipping - sellers and shipment
